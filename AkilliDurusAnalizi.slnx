@@ -1,0 +1,12 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AkilliDurusAnalizi/AkilliDurusAnalizi.csproj" Id="dcb31b07-0187-433a-841a-0acc0bba0458">
+    <BuildType Solution="Release|x64" Project="Debug" />
+    <Platform Solution="*|x64" Project="x64" />
+    <Platform Solution="Release|x86" Project="x86" />
+  </Project>
+</Solution>
